@@ -1,0 +1,3 @@
+{ "parent": "minecraft:item/handheld",
+  "textures": { "layer0": "magicschool:item/wand" },
+  "overrides": [ { "predicate": { "custom_model_data": 1 }, "model": "magicschool:item/wand_lit" } ] }
